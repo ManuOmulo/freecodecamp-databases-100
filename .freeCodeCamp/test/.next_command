@@ -1942,3 +1942,13 @@ pg_dump -cC --inserts -U freecodecamp universe > universe.sql
 git remote add origin git@github.com:ManuOmulo/freecodecamp-databases-101.git
 git branch -M main
 git add .
+git commit -m "Init Commit"
+git push -u origin main
+git push -u origin main
+ls --color=auto -al ~/.ssh
+git remote set-url origin https://github.com
+git push origin main
+git remote add origin https://github.com/ManuOmulo/freecodecamp-databases-101.git
+git remote set-url origin https://github.com/ManuOmulo/freecodecamp-databases-101.git
+git branch -M main
+git add .
